@@ -4,33 +4,31 @@
         "zephyr_version":"v4.4.0-12962-g9e7d607a394c",
         "toolchain":"zephyr/gnu",
         "commit_date":"2026-08-25T11:24:35+02:00",
-        "run_date":"2026-11-29T07:31:21+00:00",
+        "run_date":"2026-11-29T07:47:57+00:00",
         "options":{
             "help":null,
             "zephyr_base":null,
+            "verbose":1,
             "quiet":0,
             "command":"twister",
             "testsuite_root":[
                 "tests/ring_buf"
             ],
+            "device_testing":true,
+            "hardware_map":"hardware-map.yml",
+            "west_flash":[],
             "platform":[
-                "qemu_x86"
-            ],
-            "enable_coverage":true,
-            "coverage":true,
-            "coverage_basedir":"app/modules/ring_buf",
-            "coverage_platform":[
-                "qemu_x86"
+                "esp32s3_devkitc/esp32s3/procpu"
             ]
         }
     },
     "testsuites":[
         {
             "name":"homework.unit.ring_buf",
-            "arch":"x86",
-            "platform":"qemu_x86/atom",
+            "arch":"xtensa",
+            "platform":"esp32s3_devkitc/esp32s3/procpu",
             "path":"zephyr-course/tests/ring_buf",
-            "run_id":"ec9545a9fde76d6ec4c14aab95b88f27",
+            "run_id":"9b17688460d6c707a08aff4f9f46801e",
             "runnable":true,
             "retries":0,
             "toolchain":"zephyr/gnu",
@@ -39,11 +37,7 @@
             "build_time":"0.00",
             "testcases":[
                 {
-                    "identifier":"homework.unit.ring_buf.ring_buf_init.fresh_state",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume",
+                    "identifier":"homework.unit.ring_buf.ring_buf_push_pop.fifo_order",
                     "status":"None"
                 },
                 {
@@ -51,7 +45,19 @@
                     "status":"None"
                 },
                 {
+                    "identifier":"homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume",
+                    "status":"None"
+                },
+                {
                     "identifier":"homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc",
+                    "status":"None"
+                },
+                {
+                    "identifier":"homework.unit.ring_buf.ring_buf_init.fresh_state",
                     "status":"None"
                 },
                 {
@@ -60,14 +66,6 @@
                 },
                 {
                     "identifier":"homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.ring_buf.ring_buf_push_pop.fifo_order",
-                    "status":"None"
-                },
-                {
-                    "identifier":"homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc",
                     "status":"None"
                 }
             ]

@@ -1,0 +1,56 @@
+cmake:
+  application:
+    configuration-dir: '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf'
+    source-dir: '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf'
+  board:
+    name: 'esp32s3_devkitc'
+    path:
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/boards/espressif/esp32s3_devkitc'
+    qualifiers: 'esp32s3/procpu'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu.dts'
+    include-dirs:
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/ambiq/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/atmel/include'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/bouffalolab/include'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/gigadevice/include'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/infineon/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/microchip/include'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/microchip/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/nuvoton/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/nxp/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/stm32/dts'
+     - '/Users/sandeshbanjara/zephyrproject/modules/hal/ti/dts'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/include'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/include/zephyr'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/common'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/vendor'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/rx'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/x86'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/xtensa'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/sparc'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/riscv'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/posix'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/arm64'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/arm'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts/arc'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu_defconfig'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf/prj.conf'
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/esp32s3_devkitc_esp32s3_procpu/zephyr_gnu/zephyr-course/tests/ring_buf/homework.unit.ring_buf/zephyr/misc/generated/extra_kconfig_options.conf'
+    user-files:
+     - '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/Users/sandeshbanjara/zephyr-sdk-1.0.1'
+  zephyr:
+    version: '4.4.99'
+    zephyr-base: '/Users/sandeshbanjara/zephyrproject/zephyr'
+version: '0.1.0'
