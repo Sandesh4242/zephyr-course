@@ -1,8 +1,8 @@
 <testsuites>
-	<testsuite name="esp32s3_devkitc/esp32s3/procpu" timestamp="2026-11-29T18:47:59.418248" time="14.98" tests="1" failures="0" errors="0" skipped="0">
+	<testsuite name="qemu_x86/atom" timestamp="2026-11-29T18:54:22.976609" time="2.75" tests="1" failures="0" errors="0" skipped="0">
 		<properties>
 			<property name="version" value="v4.4.0-12962-g9e7d607a394c" />
 		</properties>
-		<testcase classname="esp32s3_devkitc/esp32s3/procpu:homework.unit.ring_buf" name="homework.unit.ring_buf" time="14.98" />
+		<testcase classname="qemu_x86/atom:homework.unit.ring_buf" name="homework.unit.ring_buf" time="2.75" />
 	</testsuite>
 </testsuites>

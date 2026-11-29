@@ -1,0 +1,397 @@
+2026-11-29 18:47:56,373 - twister - INFO - Using Ninja..
+2026-11-29 18:47:56,590 - twister - INFO - Zephyr version: v4.4.0-12962-g9e7d607a394c
+2026-11-29 18:47:56,603 - twister - DEBUG - Running cmake script /Users/sandeshbanjara/zephyrproject/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 18:47:56,603 - twister - DEBUG - Calling cmake: /opt/homebrew/bin/cmake -DFORMAT=json -P /Users/sandeshbanjara/zephyrproject/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 18:47:57,112 - twister - DEBUG - Finished running /Users/sandeshbanjara/zephyrproject/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 18:47:57,112 - twister - INFO - Using 'zephyr/gnu' toolchain variant.
+2026-11-29 18:47:59,408 - twister - DEBUG - Reading testsuite configuration files under /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf...
+2026-11-29 18:47:59,408 - twister - DEBUG - Found possible testsuite in /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf
+2026-11-29 18:47:59,417 - twister - DEBUG - No duplicates found.
+2026-11-29 18:47:59,417 - twister - DEBUG -  platform filter: ['esp32s3_devkitc/esp32s3/procpu']
+2026-11-29 18:47:59,417 - twister - DEBUG - platform_pattern: []
+2026-11-29 18:47:59,417 - twister - DEBUG -    vendor filter: []
+2026-11-29 18:47:59,417 - twister - DEBUG -      arch_filter: None
+2026-11-29 18:47:59,417 - twister - DEBUG -       tag_filter: None
+2026-11-29 18:47:59,417 - twister - DEBUG -      exclude_tag: None
+2026-11-29 18:47:59,417 - twister - DEBUG - Checking platform filter: ['esp32s3_devkitc/esp32s3/procpu']
+2026-11-29 18:47:59,417 - twister - INFO - Building initial testsuite list...
+2026-11-29 18:47:59,418 - twister - INFO - Built testsuite list in 0.00 seconds
+2026-11-29 18:47:59,418 - twister - INFO - Writing JSON report /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/testplan.json
+2026-11-29 18:47:59,434 - twister - INFO - Adding tasks to the queue...
+2026-11-29 18:47:59,434 - twister - DEBUG - adding esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf
+2026-11-29 18:47:59,435 - twister - INFO - Added initial list of jobs to queue
+2026-11-29 18:47:59,448 - twister - DEBUG - Running cmake on /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf for esp32s3_devkitc/esp32s3/procpu
+2026-11-29 18:47:59,470 - twister - DEBUG - Calling cmake: /opt/homebrew/bin/cmake -B/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/esp32s3_devkitc_esp32s3_procpu/zephyr_gnu/zephyr-course/tests/ring_buf/homework.unit.ring_buf -DTC_RUNID=9b17688460d6c707a08aff4f9f46801e -DTC_NAME=homework.unit.ring_buf -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/Users/sandeshbanjara/zephyrproject/.venv/bin/python3.15 -DZEPHYR_TOOLCHAIN_VARIANT=zephyr/gnu -S/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf -DBOARD=esp32s3_devkitc/esp32s3/procpu
+2026-11-29 18:47:59,498 - twister - DEBUG - Launched 8 jobs
+2026-11-29 18:48:09,986 - twister - DEBUG - Finished running cmake /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf for esp32s3_devkitc/esp32s3/procpu in 10.51 seconds
+2026-11-29 18:48:09,990 - twister - DEBUG - build test: esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf
+2026-11-29 18:48:09,990 - twister - DEBUG - Building /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf for esp32s3_devkitc/esp32s3/procpu
+2026-11-29 18:48:09,993 - twister - DEBUG - Running /opt/homebrew/bin/cmake --build /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/esp32s3_devkitc_esp32s3_procpu/zephyr_gnu/zephyr-course/tests/ring_buf/homework.unit.ring_buf
+2026-11-29 18:48:20,473 - twister - DEBUG - Finished building /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/tests/ring_buf for esp32s3_devkitc/esp32s3/procpu in 10.48 seconds
+2026-11-29 18:48:20,474 - twister - DEBUG - Determine test cases for test instance: esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf
+2026-11-29 18:48:20,475 - twister - DEBUG - Determine test cases for test suite: homework.unit.ring_buf
+2026-11-29 18:48:20,519 - twister - DEBUG - Test instance esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf already has 8 testcase(s) known: [<TestCase homework.unit.ring_buf.ring_buf_push_pop.fifo_order with None>, <TestCase homework.unit.ring_buf.ring_buf_push_pop.single_push_pop with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill with None>, <TestCase homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc with None>, <TestCase homework.unit.ring_buf.ring_buf_init.fresh_state with None>, <TestCase homework.unit.ring_buf.ring_buf_init.reinit_clears_state with None>, <TestCase homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval with None>]
+2026-11-29 18:48:20,519 - twister - DEBUG - Detected 8 Ztest case(s): [homework.unit.ring_buf.ring_buf_boundaries.is_full_after_fill, homework.unit.ring_buf.ring_buf_boundaries.pop_null_returns_einval, homework.unit.ring_buf.ring_buf_boundaries.peek_does_not_consume, homework.unit.ring_buf.ring_buf_push_pop.push_full_returns_enospc, homework.unit.ring_buf.ring_buf_push_pop.fifo_order, homework.unit.ring_buf.ring_buf_push_pop.single_push_pop, homework.unit.ring_buf.ring_buf_init.reinit_clears_state, homework.unit.ring_buf.ring_buf_init.fresh_state] in /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/esp32s3_devkitc_esp32s3_procpu/zephyr_gnu/zephyr-course/tests/ring_buf/homework.unit.ring_buf/zephyr/zephyr.elf
+2026-11-29 18:48:20,524 - twister - DEBUG - Retain DUT:esp32s3_devkitc/esp32s3/procpu, Id:/dev/cu.usbserial-10, counter:1, failures:0
+2026-11-29 18:48:20,524 - twister - DEBUG - run test: esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf
+2026-11-29 18:48:20,525 - twister - DEBUG - Reset instance status from 'passed' to None before run.
+2026-11-29 18:48:20,525 - twister - DEBUG - Using serial device /dev/cu.usbserial-10 @ 115200 baud
+2026-11-29 18:48:20,525 - twister - DEBUG - Flash command: ['west', 'flash', '--no-rebuild', '-d', '/Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/esp32s3_devkitc_esp32s3_procpu/zephyr_gnu/zephyr-course/tests/ring_buf/homework.unit.ring_buf', '--runner', 'esp32', '--', '--esp-device', '/dev/cu.usbserial-10']
+2026-11-29 18:48:28,886 - twister - DEBUG - -- west flash: using runner esp32
+reset after flashing requested
+Flashing esp32s3 chip on /dev/cu.usbserial-10 (921600bps)
+esptool v5.5.0
+Serial port /dev/cu.usbserial-10:
+Connecting...
+Detecting chip type... ESP32-S3
+Connected to ESP32-S3 on /dev/cu.usbserial-10:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                28:37:2f:81:e5:88
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 921600...
+Changed.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00022fff...
+Writing at 0x00004000 ━━━                             11.4% 16.00kB/139.86kB [0s] 
+Writing at 0x00008000 ━━━━━━╸                         22.9% 32.00kB/139.86kB [0s] 
+Writing at 0x0000c000 ━━━━━━━━━━                      34.3% 48.00kB/139.86kB [0s] 
+Writing at 0x00010000 ━━━━━━━━━━━━━╸                  45.8% 64.00kB/139.86kB [0s] 
+Writing at 0x00014000 ━━━━━━━━━━━━━━━━━               57.2% 80.00kB/139.86kB [1s] 
+Writing at 0x00018000 ━━━━━━━━━━━━━━━━━━━━╸           68.6% 96.00kB/139.86kB [1s] 
+Writing at 0x0001c000 ━━━━━━━━━━━━━━━━━━━━━━━━        80.1% 112.00kB/139.86kB [1s] 
+Writing at 0x00020000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━     91.5% 128.00kB/139.86kB [1s] 
+Writing at 0x00022f74 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 139.86kB/139.86kB [2s] 
+Wrote 143220 bytes at 0x00000000 in 2.3 seconds (488.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...
+
+2026-11-29 18:48:28,889 - twister - DEBUG - Attach serial device /dev/cu.usbserial-10 @ 115200 baud
+2026-11-29 18:48:28,890 - twister - DEBUG - Applying ESP32 RTS/DTR reset sequence
+2026-11-29 18:48:29,081 - twister - DEBUG - DEVICE: ESP-ROM:esp32s3-20210327
+2026-11-29 18:48:29,087 - twister - DEBUG - DEVICE: Build:Mar 27 2021
+2026-11-29 18:48:29,092 - twister - DEBUG - DEVICE: rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-11-29 18:48:29,092 - twister - DEBUG - DEVICE: SPIWP:0xee
+2026-11-29 18:48:29,093 - twister - DEBUG - DEVICE: mode:DIO, clock div:1
+2026-11-29 18:48:29,097 - twister - DEBUG - DEVICE: load:0x3fc8eac0,len:0x22d8
+2026-11-29 18:48:29,097 - twister - DEBUG - DEVICE: load:0x40374000,len:0xaaac
+2026-11-29 18:48:29,120 - twister - DEBUG - DEVICE: load:0x50000000,len:0x24
+2026-11-29 18:48:29,121 - twister - DEBUG - DEVICE: SHA-256 comparison failed:
+2026-11-29 18:48:29,130 - twister - DEBUG - DEVICE: Calculated: ce9e083d91b04cbd35976efaf84091a9bf3d978eb45d9160c008abf05883b1c4
+2026-11-29 18:48:29,136 - twister - DEBUG - DEVICE: Expected: 0000000010320000000000000000000000000000000000000000000000000000
+2026-11-29 18:48:29,136 - twister - DEBUG - DEVICE: Attempting to boot anyway...
+2026-11-29 18:48:29,137 - twister - DEBUG - DEVICE: entry 0x40378a54
+2026-11-29 18:48:29,142 - twister - DEBUG - DEVICE: I (soc_init): ESP Simple boot
+2026-11-29 18:48:29,147 - twister - DEBUG - DEVICE: I (soc_init): compile time Nov 29 2026 18:48:14
+2026-11-29 18:48:29,148 - twister - DEBUG - DEVICE: W (soc_init): Unicore bootloader
+2026-11-29 18:48:29,153 - twister - DEBUG - DEVICE: I (soc_init): chip revision: v0.2
+2026-11-29 18:48:29,153 - twister - DEBUG - DEVICE: I (flash_init): Boot SPI Speed : 80MHz
+2026-11-29 18:48:29,159 - twister - DEBUG - DEVICE: I (flash_init): SPI Mode       : DIO
+2026-11-29 18:48:29,164 - twister - DEBUG - DEVICE: I (flash_init): SPI Flash Size : 8MB
+2026-11-29 18:48:29,169 - twister - DEBUG - DEVICE: I (boot): DRAM	: lma=00000020h vma=3fc8eac0h size=022d8h (  8920)
+2026-11-29 18:48:29,175 - twister - DEBUG - DEVICE: I (boot): IRAM	: lma=00002300h vma=40374000h size=0aaach ( 43692)
+2026-11-29 18:48:29,181 - twister - DEBUG - DEVICE: I (boot): RTC_DATA	: lma=0000cdb4h vma=50000000h size=00024h (    36)
+2026-11-29 18:48:29,186 - twister - DEBUG - DEVICE: I (boot): IROM	: lma=00010000h vma=42000000h size=05590h ( 21904)
+2026-11-29 18:48:29,192 - twister - DEBUG - DEVICE: I (boot): DROM	: lma=00020000h vma=3c010000h size=02f74h ( 12148)
+2026-11-29 18:48:29,192 - twister - DEBUG - DEVICE: I (boot): libc heap size 340 kB.
+2026-11-29 18:48:29,203 - twister - DEBUG - DEVICE: I (cache): Instruction cache: size 16KB, 8Ways, cache line size 32Byte
+2026-11-29 18:48:29,203 - twister - DEBUG - DEVICE: I (spi_flash): detected chip: gd
+2026-11-29 18:48:29,205 - twister - DEBUG - DEVICE: I (spi_flash): flash io: dio
+2026-11-29 18:48:29,219 - twister - DEBUG - DEVICE: ***** delaying boot 5000ms (per build configuration) *****
+2026-11-29 18:48:34,223 - twister - DEBUG - DEVICE: *** Booting Zephyr OS build v4.4.0-12962-g9e7d607a394c (delayed boot 5000ms) ***
+2026-11-29 18:48:34,225 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_push_pop
+2026-11-29 18:48:34,229 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,235 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,236 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,241 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,246 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,251 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,252 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,262 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,263 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,268 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,273 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,274 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,279 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,284 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,290 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,291 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,295 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,303 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,305 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,308 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,313 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,318 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,319 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,324 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,329 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,335 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,336 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,358 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,358 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,359 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,359 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,359 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_push_pop succeeded
+2026-11-29 18:48:34,362 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_push_pop
+2026-11-29 18:48:34,368 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,368 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,373 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,379 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,384 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,385 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,390 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,395 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,396 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,401 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,407 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,413 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,414 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,423 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,425 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,429 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,431 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,440 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,443 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,450 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,451 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,451 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,457 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,463 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,463 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,470 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,473 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,483 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,485 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,486 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,491 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,495 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_push_pop succeeded
+2026-11-29 18:48:34,496 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_push_pop
+2026-11-29 18:48:34,502 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,508 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,513 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,515 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,524 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,528 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,530 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,535 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,536 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,541 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,546 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,552 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,553 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,557 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,563 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,566 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,568 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,574 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,580 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,582 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,585 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,591 - twister - DEBUG - DEVICE: START - test_single_push_pop
+2026-11-29 18:48:34,596 - twister - DEBUG - DEVICE: PASS - test_single_push_pop in 0.001 seconds
+2026-11-29 18:48:34,601 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,604 - twister - DEBUG - DEVICE: START - test_push_full_returns_enospc
+2026-11-29 18:48:34,607 - twister - DEBUG - DEVICE: W: buffer full (capacity=4)
+2026-11-29 18:48:34,612 - twister - DEBUG - DEVICE: PASS - test_push_full_returns_enospc in 0.003 seconds
+2026-11-29 18:48:34,619 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,621 - twister - DEBUG - DEVICE: START - test_fifo_order
+2026-11-29 18:48:34,623 - twister - DEBUG - DEVICE: PASS - test_fifo_order in 0.001 seconds
+2026-11-29 18:48:34,629 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,631 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_push_pop succeeded
+2026-11-29 18:48:34,636 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_init
+2026-11-29 18:48:34,640 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,642 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,646 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,657 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,658 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,659 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,668 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,669 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,673 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,679 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,680 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,686 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,690 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,695 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,697 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,702 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,707 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,712 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,718 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,720 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_init succeeded
+2026-11-29 18:48:34,724 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_init
+2026-11-29 18:48:34,729 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,730 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,738 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,740 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,746 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,764 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,765 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,765 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,765 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,768 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,768 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,774 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,779 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,779 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,784 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,790 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,795 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,796 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,801 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,806 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_init succeeded
+2026-11-29 18:48:34,815 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_init
+2026-11-29 18:48:34,819 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,820 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,824 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,829 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,829 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,836 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,859 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,860 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,861 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,863 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,863 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,864 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,868 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,868 - twister - DEBUG - DEVICE: START - test_reinit_clears_state
+2026-11-29 18:48:34,873 - twister - DEBUG - DEVICE: PASS - test_reinit_clears_state in 0.001 seconds
+2026-11-29 18:48:34,879 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,884 - twister - DEBUG - DEVICE: START - test_fresh_state
+2026-11-29 18:48:34,885 - twister - DEBUG - DEVICE: PASS - test_fresh_state in 0.001 seconds
+2026-11-29 18:48:34,890 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,895 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_init succeeded
+2026-11-29 18:48:34,896 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_boundaries
+2026-11-29 18:48:34,906 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,907 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:34,912 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:34,918 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,923 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:34,924 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:34,929 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:34,934 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,935 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:34,940 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:34,946 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,951 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:34,957 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:34,962 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,966 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:34,968 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:34,973 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:34,979 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,983 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:34,985 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:34,991 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:34,996 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:34,998 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,001 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,007 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,012 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,018 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,023 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,024 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,029 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,035 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,040 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_boundaries succeeded
+2026-11-29 18:48:35,041 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_boundaries
+2026-11-29 18:48:35,047 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,052 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,053 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,057 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,063 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,068 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,074 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,079 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,081 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,085 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,091 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,096 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,100 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,102 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,107 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,107 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,113 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,118 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,123 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,129 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,135 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,136 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,140 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,145 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,151 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,152 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,157 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,163 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,168 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,169 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,179 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,180 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_boundaries succeeded
+2026-11-29 18:48:35,184 - twister - DEBUG - DEVICE: Running TESTSUITE ring_buf_boundaries
+2026-11-29 18:48:35,190 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,191 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,196 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,201 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,209 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,210 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,212 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,218 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,224 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,229 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,236 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,237 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,240 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,246 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,253 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,255 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,257 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,262 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,269 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,270 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,276 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,279 - twister - DEBUG - DEVICE: START - test_is_full_after_fill
+2026-11-29 18:48:35,285 - twister - DEBUG - DEVICE: PASS - test_is_full_after_fill in 0.001 seconds
+2026-11-29 18:48:35,296 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,297 - twister - DEBUG - DEVICE: START - test_pop_null_returns_einval
+2026-11-29 18:48:35,298 - twister - DEBUG - DEVICE: E: value pointer is NULL
+2026-11-29 18:48:35,302 - twister - DEBUG - DEVICE: PASS - test_pop_null_returns_einval in 0.003 seconds
+2026-11-29 18:48:35,318 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,320 - twister - DEBUG - DEVICE: START - test_peek_does_not_consume
+2026-11-29 18:48:35,321 - twister - DEBUG - DEVICE: PASS - test_peek_does_not_consume in 0.001 seconds
+2026-11-29 18:48:35,321 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,323 - twister - DEBUG - DEVICE: TESTSUITE ring_buf_boundaries succeeded
+2026-11-29 18:48:35,329 - twister - DEBUG - DEVICE: ------ TESTSUITE SUMMARY START ------
+2026-11-29 18:48:35,334 - twister - DEBUG - DEVICE: SUITE PASS - 100.00% [ring_buf_boundaries]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.005 seconds
+2026-11-29 18:48:35,345 - twister - DEBUG - DEVICE: - PASS - [ring_buf_boundaries.test_is_full_after_fill] duration = 0.001 seconds
+2026-11-29 18:48:35,351 - twister - DEBUG - DEVICE: - PASS - [ring_buf_boundaries.test_peek_does_not_consume] duration = 0.001 seconds
+2026-11-29 18:48:35,359 - twister - DEBUG - DEVICE: - PASS - [ring_buf_boundaries.test_pop_null_returns_einval] duration = 0.003 seconds
+2026-11-29 18:48:35,368 - twister - DEBUG - DEVICE: SUITE PASS - 100.00% [ring_buf_init]: pass = 2, fail = 0, skip = 0, total = 2 duration = 0.002 seconds
+2026-11-29 18:48:35,374 - twister - DEBUG - DEVICE: - PASS - [ring_buf_init.test_fresh_state] duration = 0.001 seconds
+2026-11-29 18:48:35,382 - twister - DEBUG - DEVICE: - PASS - [ring_buf_init.test_reinit_clears_state] duration = 0.001 seconds
+2026-11-29 18:48:35,391 - twister - DEBUG - DEVICE: SUITE PASS - 100.00% [ring_buf_push_pop]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.005 seconds
+2026-11-29 18:48:35,397 - twister - DEBUG - DEVICE: - PASS - [ring_buf_push_pop.test_fifo_order] duration = 0.001 seconds
+2026-11-29 18:48:35,401 - twister - DEBUG - DEVICE: - PASS - [ring_buf_push_pop.test_push_full_returns_enospc] duration = 0.003 seconds
+2026-11-29 18:48:35,412 - twister - DEBUG - DEVICE: - PASS - [ring_buf_push_pop.test_single_push_pop] duration = 0.001 seconds
+2026-11-29 18:48:35,414 - twister - DEBUG - DEVICE: ------ TESTSUITE SUMMARY END ------
+2026-11-29 18:48:35,423 - twister - DEBUG - DEVICE: ===================================================================
+2026-11-29 18:48:35,425 - twister - DEBUG - DEVICE: RunID: 9b17688460d6c707a08aff4f9f46801e
+2026-11-29 18:48:35,427 - twister - DEBUG - DEVICE: PROJECT EXECUTION SUCCESSFUL
+2026-11-29 18:48:35,506 - twister - DEBUG - run status: esp32s3_devkitc/esp32s3/procpu/zephyr/gnu/homework.unit.ring_buf passed
+2026-11-29 18:48:35,509 - twister - DEBUG - Release DUT:esp32s3_devkitc/esp32s3/procpu, Id:/dev/cu.usbserial-10, counter:1, failures:0
+2026-11-29 18:48:35,517 - twister - INFO - 1/1 esp32s3_devkitc/esp32s3/procpu homework.unit.ring_buf                        [32mPASSED[39m (device: /dev/cu.usbserial-10, 14.980s <zephyr/gnu>)
+2026-11-29 18:48:35,527 - twister - INFO - 1 test scenarios (1 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+2026-11-29 18:48:35,531 - twister - INFO - [32m1 of 1[39m executed test configurations passed (100.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 39.16 seconds.
+2026-11-29 18:48:35,531 - twister - INFO - 8 of 8 executed test cases passed (100.00%) on 1 out of total 1702 platforms (0.06%).
+2026-11-29 18:48:35,531 - twister - INFO - [32m1[39m test configurations executed on platforms, [36m0[39m test configurations were only built.
+2026-11-29 18:48:35,532 - twister - INFO - Saving reports...
+2026-11-29 18:48:35,532 - twister - INFO - Writing JSON report /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/twister.json
+2026-11-29 18:48:35,533 - twister - INFO - Writing xunit report /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/twister.xml...
+2026-11-29 18:48:35,534 - twister - INFO - Writing xunit report /Users/sandeshbanjara/zephyrproject/zephyr/zephyr-course/twister-out/twister_report.xml...
+2026-11-29 18:48:35,534 - twister - INFO - Run completed
