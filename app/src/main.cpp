@@ -41,11 +41,11 @@ int main(void)
     if (!device_is_ready(strip)) return 0;
 
     while (1) {
-        led_state = !led_state;
-        memset(&pixel, 0, sizeof(pixel));
-        pixel.g = led_state ? 0x20 : 0;
-        led_strip_update_rgb(strip, &pixel, 1);
-        LOG_INF("LED state: %s", led_state ? "ON" : "OFF");
+        // led_state = !led_state;
+        // memset(&pixel, 0, sizeof(pixel));
+        // pixel.g = led_state ? 0x20 : 0;
+        // led_strip_update_rgb(strip, &pixel, 1);
+        // LOG_INF("LED state: %s", led_state ? "ON" : "OFF");
         k_msleep(CONFIG_APP_HEARTBEAT_PERIOD_MS);
     }
     return 0;
