@@ -1,0 +1,9 @@
+- connected: true
+  id: '/dev/cu.usbserial-10'
+  platform: esp32s3_devkitc/esp32s3/procpu
+  product: ESP32-S3
+  runner: esp32
+  serial: /dev/cu.usbserial-10
+  baud: 115200
+  flash_before: true
+  flash_timeout: 120

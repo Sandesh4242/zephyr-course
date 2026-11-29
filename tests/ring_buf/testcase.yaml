@@ -7,7 +7,9 @@ common:
 
 tests:
   homework.unit.ring_buf:
-    platform_allow: 
-     - native_sim
-     - qemu_x86
-    timeout: 60
+    platform_allow:
+      - native_sim
+      - qemu_x86
+      - esp32s3_devkitc/esp32s3/procpu
+    timeout: 120
+    harness: ztest
