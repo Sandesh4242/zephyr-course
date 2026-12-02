@@ -5,4 +5,5 @@ find_package(Zephyr REQUIRED)
 project(my_zephyr_app)
 
 target_sources(app PRIVATE src/main.cpp)
+target_sources(app PRIVATE boards/my_board/my_board.c)
 add_subdirectory(drivers/our_driver)

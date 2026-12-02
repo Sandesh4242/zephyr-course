@@ -34,7 +34,6 @@ namespace {
 
 int main(void)
 {
-    LOG_INF("Board Initialized");
     test();
     bool led_state = true;
 
